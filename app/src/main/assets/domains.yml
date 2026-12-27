@@ -1,0 +1,1262 @@
+# Domains of Shame v2.3.0 — Cross-browser, Chromium/Firefox forks, AI agent, Windows 11 & Android telemetry domains
+# Add new domains under the appropriate category. The patchers (C++ GUI & PowerShell) and CI use this file.
+# Format: plain domain or URL path (YAML list under each category).
+# Sources: Chrome 159, Brave 159, Edge 159, Norton Neo 159, Opera/GX/Air, Maxthon, Vivaldi, Yandex, Arc,
+#          Avast/AVG Secure Browser, Chromium forks, Firefox/Gecko forks (Mercury, Waterfox, Floorp, Zen, Pale Moon),
+#          Windows 11 Build 26100, BrowserOS Neo 155, Antigravity 2.42, Android 14
+
+crash_reporting:
+  - crashpad.chromium.org
+  - clients2.google.com/cr/report
+  - clients2.google.com/cr/staging_report
+  - sb-ssl.google.com/safebrowsing/clientreport/phishing
+  - sb-ssl.google.com/safebrowsing/clientreport/login
+  - sb-ssl.google.com/safebrowsing/clientreport/chrome-reset
+  - sb-ssl.google.com/safebrowsing/clientreport/download
+  - sb-ssl.google.com/safebrowsing/clientreport/incident
+
+domain_reliability_beacons:
+  - beacons.gcp.gvt2.com
+  - beacons.gvt2.com
+  - beacons2.gvt2.com
+  - beacons3.gvt2.com
+  - beacons4.gvt2.com
+  - beacons5.gvt2.com
+  - beacons5.gvt3.com
+  - clients2.google.com/domainreliability/upload
+
+metrics_and_telemetry:
+  - chromereporting-pa.googleapis.com
+  - chromemodelquality-pa.googleapis.com
+  - phosphor-pa.googleapis.com
+  - sctauditing-pa.googleapis.com
+  - webpermissionpredictions.googleapis.com
+  - ckintersect-pa.googleapis.com
+  - federatedcompute-pa.googleapis.com
+  - confection.pa.googleapis.com
+  - footprints-pa.googleapis.com
+  - ipprotection-ppissuer.googleapis.com
+  - safebrowsing.google.com/safebrowsing/clientreport/crx-telemetry
+  - safebrowsing.google.com/safebrowsing/clientreport/chrome-sct-auditing
+  - safebrowsing.google.com/safebrowsing/uploads/scan
+  - safebrowsing.google.com/safebrowsing/uploads/consumer
+  - safebrowsing.google.com/safebrowsing/uploads/chrome
+  - www.gstatic.com/chrome/private-metrics/data-upload-config
+  - infobar-internals.google.com
+  - enterprise-safebrowsing.googleapis.com
+  - memex-pa.googleapis.com
+  - appsitemsuggest-pa.googleapis.com
+  - wallet1ppasses.pa.googleapis.com
+  - ohttp-relay-safebrowsing-chrome.google.fastly-edge.com
+
+optimization_and_ai:
+  - optimizationguide-pa.googleapis.com
+  - chromemodelexecution-pa.googleapis.com
+  - geminiweb-pa.googleapis.com
+  - aratea-pa.googleapis.com
+  - privatearatea.pa.googleapis.com
+  - autopush-aratea-pa.sandbox.googleapis.com
+  - generativelanguage.googleapis.com
+  - aicode.googleapis.com
+  - aida.googleapis.com
+  - contextmemoryservice.pa.googleapis.com
+  - chromeskills.pa.googleapis.com
+  - agenticpermission.pa.googleapis.com
+
+activity_tracking:
+  - history.google.com/history/api
+  - myactivity.google.com
+  - footprints-pa.googleapis.com/v1/read_chrome_history
+  - footprints-pa.googleapis.com/v1/delete_chrome_history
+  - footprints-pa.googleapis.com/v1/get_facs
+  - footprints-pa.googleapis.com/v1/update_activity_controls_settings
+
+variations_and_experiments:
+  - clientservices.googleapis.com/chrome-variations
+
+auto_update:
+  - update.googleapis.com
+  - tools.google.com/service/update2
+  - dl.google.com
+
+device_checkin_and_push:
+  - android.clients.google.com/checkin
+  - android.clients.google.com/c2dm/register3
+  - fcm.googleapis.com
+  - jmt17.google.com/fcm
+
+connectivity_checks:
+  - connectivitycheck.gstatic.com
+  - dns-tunnel-check.googlezip.net
+  - tls-tunnel-check.googlezip.net
+  - tunnel.googlezip.net
+
+geolocation:
+  - www.googleapis.com/geolocation/v1/geolocate
+
+feedback_and_speech:
+  - www.google.com/tools/feedback
+  - www.google.com/speech-api
+
+device_management:
+  - m.google.com/devicemanagement
+
+corp_internal:
+  - login.corp.google.com
+  - sslproxy.corp.google.com
+  - gemini.corp.google.com
+  - gemini-preprod.corp.google.com
+  - gemini-staging.corp.google.com
+  - gemini-autopush.corp.google.com
+  - remotedesktop.corp.google.com
+  - remotedesktop-autopush.corp.google.com
+  - remotedesktop-daily-6.corp.google.com
+  - chrome-staging.corp.google.com
+
+# ═══════════════════════════════════════════════════════════════════════════
+# MICROSOFT EDGE — extracted from Edge 157.0.4341.60 & Edge 159.0.4402.72
+# ═══════════════════════════════════════════════════════════════════════════
+
+edge_telemetry_and_diagnostics:
+  - api.diagnostics.office.com
+  - api.diagnosticssdf.office.com
+  - api.msa.diagnostics.office.com
+  - aria.microsoft.com
+  - browser.events.data.msn.com
+  - browser.pipe.aria.microsoft.com
+  - collector.azure.eaglex.ic.gov
+  - collector.azure.microsoft.scloud
+  - collector.sovcloud-api.de
+  - collector.sovcloud-api.fr
+  - diagnostics.ods.svc.cloud.microsoft
+  - msit.diagnostics.ods.svc.cloud.microsoft
+  - petrol.office.microsoft.com
+  - extensiondiagnostic.edgebrowser.microsoft-testing-falcon.io
+  - extensionwebstorebase.edgebrowser.microsoft-testing-falcon.io
+  - edge.microsoft.com/enterprisesitemanagement/edge/EdgeReporting
+  - edge.activity.windows.com
+  - events.data.microsoft.com
+  - events-sandbox.data.msn.com
+  - events.data.msn.com
+  - functional.events.data.microsoft.com
+  - mobile.events.data.microsoft.com
+  - au-mobile.events.data.microsoft.com
+  - eu-mobile.events.data.microsoft.com
+  - eu-office.events.data.microsoft.com
+  - jp-mobile.events.data.microsoft.com
+  - us-mobile.events.data.microsoft.com
+  - nw-umwatson.events.data.microsoft.com
+  - pf.events.data.microsoft.com
+  - pf.pipe.aria.microsoft.com
+  - ppe.activity.windows.com
+  - self.events.data.microsoft.com
+  - tb.events.data.microsoft.com
+  - tb.pipe.aria.microsoft.com
+  - test-kmwatsonc.events.data.microsoft.com
+  - test-umwatsonc.events.data.microsoft.com
+  - vortex-sandbox.data.msn.com
+  - vortex.data.msn.com
+  - watson.telemetry.microsoft.com
+  - web.vortex-sandbox.data.msn.com
+  - web.vortex.data.msn.com
+
+edge_experimentation:
+  - clients.config.gcc.office.net
+  - clients.config.office.net
+  - config.edge.skype.com
+  - ecs.office.com
+  - sip.clients.config.office.net
+  - nfx.cintest1.m365-copilot-nfx.centralindia-test.cosmic-int.office.net
+
+edge_copilot_and_ai:
+  - auth.copilot.microsoft.com
+  - cnai.bing.com
+  - copilot.cloud.microsoft
+  - copilot.cloud.microsoft.com
+  - copilot.com
+  - copilot.microsoft.com
+  - copilot-stg.com
+  - copilotstaging.microsoft.com
+  - copilotstudio.microsoft.com
+  - cr.m365copilotapp.svc.cloud.microsoft
+  - dod.copilot.usgovcloud.microsoft
+  - edgeservices.bing.com
+  - m365copilotapp.svc.cloud.microsoft
+  - nativetools.enterprisesydney-ppe.substrate.office.com
+  - nativetools.enterprisesydney.substrate.office.com
+  - securitycopilot.microsoft.com
+  - sydney.office.com
+  - turing-writingassistance.edge.microsoft.com
+  - www.copilot-stg.com
+  - www.copilot.microsoft.com
+
+edge_shopping_and_wallet:
+  - api.edgeoffer.microsoft.com
+  - cdn.edgeoffer.microsoft.com
+  - edgeassetservice.azureedge.net
+  - edgeshopping.microsoft.com
+  - edgeshoppingstatic.azureedge.net
+  - edgeshoppingstatic2.azureedge.net
+  - grocery.microsoft.com
+  - mswallet.webxtsvc.microsoft.com
+  - xpaywalletcdn-prod.azureedge.net
+
+edge_msn_news_feed:
+  - api.msn.com
+  - appex-rf.msn.com
+  - assets.msn.com
+  - edgecompanion.msn.com
+  - ent-api.msn.com
+  - enterprisenews.microsoft.com
+  - microsoftnews.msn.com
+  - microsoftstart.msn.com
+  - ntp.msn.com
+  - superapp.msn.com
+  - www.microsoftnews.cn
+  - www.microsoftnews.com
+
+edge_smartscreen:
+  - app-edge.smartscreen.microsoft.com
+  - australia.smartscreen.microsoft.com
+  - austria.smartscreen.microsoft.com
+  - brazil.smartscreen.microsoft.com
+  - canada.smartscreen.microsoft.com
+  - chile.smartscreen.microsoft.com
+  - data-edge.smartscreen.microsoft.com
+  - denmark.smartscreen.microsoft.com
+  - dl-edge.smartscreen.microsoft.com
+  - edgeerrorpage.microsoft.com
+  - europe.smartscreen.microsoft.com
+  - feedback.smartscreen.microsoft.com
+  - france.smartscreen.microsoft.com
+  - germany.smartscreen.microsoft.com
+  - greece.smartscreen.microsoft.com
+  - india.smartscreen.microsoft.com
+  - israel.smartscreen.microsoft.com
+  - italy.smartscreen.microsoft.com
+  - japan.smartscreen.microsoft.com
+  - malaysia.smartscreen.microsoft.com
+  - mexico.smartscreen.microsoft.com
+  - nav-edge.smartscreen.microsoft.com
+  - nav.smartscreen.microsoft.com
+  - newzealand.smartscreen.microsoft.com
+  - norway.smartscreen.microsoft.com
+  - ping-edge.smartscreen.microsoft.com
+  - poland.smartscreen.microsoft.com
+  - postnav-edge.smartscreen.microsoft.com
+  - qatar.smartscreen.microsoft.com
+  - singapore.smartscreen.microsoft.com
+  - smartscreen.microsoft.com
+  - southafrica.smartscreen.microsoft.com
+  - southkorea.smartscreen.microsoft.com
+  - spain.smartscreen.microsoft.com
+  - sweden.smartscreen.microsoft.com
+  - switzerland.smartscreen.microsoft.com
+  - taiwan.smartscreen.microsoft.com
+  - telem-edge.smartscreen.microsoft.com
+  - uae.smartscreen.microsoft.com
+  - unitedkingdom.smartscreen.microsoft.com
+  - unitedstates.smartscreen.microsoft.com
+
+edge_promotions_and_rewards:
+  - api.rewards.microsoft.com
+  - bingwallpaper.microsoft.com
+  - microsoftedgetips.microsoft.com
+  - microsoftedgewelcome.microsoft.com
+  - prod.rewardsplatform.microsoft.com
+  - rewards.bing.com
+  - rewards.microsoft.com
+
+edge_ad_tracking:
+  - api.webxtsvc.microsoft.com
+  - appex.bing.com
+  - bat.bing.com
+  - c.bing.com
+  - ec-expand.webxtsvc-int.microsoft.com
+  - webxtsvc-ppe.microsoft.com
+  - webxtsvc.microsoft.com
+
+# ═══════════════════════════════════════════════════════════════════════════
+# NORTON NEO BROWSER — extracted from Neo 156.0.10410.108 & 159.0.11484.113 (NeoProtect.exe)
+# ═══════════════════════════════════════════════════════════════════════════
+
+neo_telemetry_and_tracking:
+  - stats.neobrowser.ai
+  - stats-stage.neobrowser.ai
+  - stats-test.neobrowser.ai
+  - crash.neobrowser.ai
+  - config.neobrowser.ai
+  - personalization.neobrowser.ai
+  - onboarding.neobrowser.ai
+  - onboarding-test.neobrowser.ai
+  - whatsnew.neobrowser.ai
+  - scam-analyzer.neobrowser.ai
+  - ai-server.neobrowser.ai
+  - memory.neobrowser.ai
+  - rt.neobrowser.ai
+  - vpncenter.neobrowser.ai
+  - contact-us.neobrowser.ai
+  - price-compare.neobrowser.ai
+  - redirect.neobrowser.ai
+  - neoclaw-extapp.agenttrusthub.ai
+  - sync-test.neobrowser.ai
+  - yt-relay.neobrowser.ai
+
+neo_update_and_bloat:
+  - update.neobrowser.ai
+  - static.neobrowser.ai
+  - assets.neotoday.ai
+  - engagement-content.avastbrowser.com
+  - update-filters.securebrowser.com
+  - cdn-download.securebrowser.com
+  - webstore-static.avast.com
+  - s-install.avcdn.net
+
+avast_and_norton_reputation_and_tracking:
+  - avast.telemetry.eyeo.com
+  - analytics.avcdn.net
+  - honzik.avcdn.net
+  - s-eula.avcdn.net
+  - urlite.ff.avast.com
+  - ip-info.ff.avast.com
+  - my-win.ff.avast.com
+  - domainrep.ff.avast.com
+  - filerep-replica-win.ff.avast.com
+  - filerep-replica.ff.int.avast.com
+  - hmic-vbs.ff.avast.com
+  - scavenger-haruspex-server-prod.svc.avast.com
+  - netrep.svc.avast.com
+  - outside-scanner.ff.avast.com
+  - outside-scanner-v6.ff.avast.com
+  - shepherd.ff.avast.com
+  - ncc.avast.com
+  - secure-ncc.avast.com
+  - secure.avastdns.com
+  - ai.gendigital.com
+  - asp-cdn.ff.avast.com
+  - buy.norton.com
+  - searchsafe.norton.com
+  - safesearch.avira.com
+  - www.nortonlifelock.com
+
+# ═══════════════════════════════════════════════════════════════════════════
+# CHATGPT & OPENAI — extracted from ChatGPT Desktop, Codex.exe & app.asar
+# ═══════════════════════════════════════════════════════════════════════════
+
+chatgpt_and_openai_telemetry:
+  - ab.chatgpt.com
+  - api.oaistatsig.com
+  - statsigcdn.openai.com
+  - o33249.ingest.sentry.io
+  - o33249.ingest.us.sentry.io
+  - connect.ads.openai.com
+  - ads.openai.com
+  - connect.ads.openai-staging.com
+  - openai.qualtrics.com
+  - www.datadoghq-browser-agent.com
+  - chatgpt.com/ces/v1/rgstr
+
+# ═══════════════════════════════════════════════════════════════════════════
+# AI AGENTS & CODING TOOLS (DeepAI Code, OpenCode, Atomic Agent, ZCode, Qwen)
+# ═══════════════════════════════════════════════════════════════════════════
+
+ai_agents_telemetry_and_tracking:
+  # DeepAI Code ("adcode")
+  - o447951.ingest.sentry.io
+  - o72837.ingest.us.sentry.io
+  - downloads.deepai.org
+  # Atomic Agent
+  - o4511710615699456.ingest.us.sentry.io
+  # ZCode
+  - zcode.z.ai/api/v1/event/report
+  # Qwen (Alibaba telemetry)
+  - log.alibaba-inc.com
+  - service-usertrack.alibaba-inc.com
+  - alidt.alicdn.com
+  # Common AI Agent SDK Trackers (PostHog, Statsig, Mixpanel, Segment, Datadog)
+  - us.i.posthog.com
+  - eu.i.posthog.com
+  - app.posthog.com
+  - statsigapi.net
+  - api.statsig.com
+  - events.statsigapi.net
+  - api.mixpanel.com
+  - api-js.mixpanel.com
+  - api-eu.mixpanel.com
+  - api.segment.io
+  - cdn.segment.com
+  - events.launchdarkly.com
+  - browser-http-intake.logs.datadoghq.com
+  - http-intake.logs.datadoghq.com
+
+# ═══════════════════════════════════════════════════════════════════════════
+# BROWSEROS NEO (BROWSERCLAW) — extracted from BrowserOS Neo 155.0.8318.26
+# ═══════════════════════════════════════════════════════════════════════════
+
+browseros_neo_telemetry_and_tracking:
+  - o4510545525932032.ingest.us.sentry.io
+  - cdn.browseros.com
+  - us.posthog.com
+  - eu.posthog.com
+
+# ═══════════════════════════════════════════════════════════════════════════
+# GOOGLE GEMINI DESKTOP & ANTIGRAVITY TELEMETRY
+# ═══════════════════════════════════════════════════════════════════════════
+
+gemini_and_antigravity_telemetry:
+  # Google Clearcut / Streamz telemetry loggers
+  - play.google.com/log
+  - play.googleapis.com/log
+  - c.play.google.com
+  # Account capability profiling
+  - accountcapabilities-pa.googleapis.com
+  # Cloud Run auto-updaters
+  - antigravity-hub-auto-updater-974169037036.us-central1.run.app
+  - antigravity-ide-auto-updater-974169037036.us-central1.run.app
+
+# ═══════════════════════════════════════════════════════════════════════════
+# ANDROID (MOTOROLA EDGE+ 2022 / ANDROID 14) — extracted from device APKs
+# ═══════════════════════════════════════════════════════════════════════════
+
+android_motorola_lenovo_oem_telemetry:
+  # Lenovo Universal Device Client (udc.lenovo.com.udclient)
+  - udc.lenovo.com
+  - uds.lenovo.com
+  - geo.uds.lenovo.com
+  - budc.lenovo.com
+  - ccudc.lenovo.com
+  - ddudc.lenovo.com
+  - eudc.lenovo.com
+  - fudc.lenovo.com
+  - judc.lenovo.com
+  - kudc.lenovo.com
+  - mudc.lenovo.com
+  - oudc.lenovo.com
+  - pudc.lenovo.com
+  - qudc.lenovo.com
+  - rudc.lenovo.com
+  - sudc.lenovo.com
+  - tudc.lenovo.com
+  - vudc.lenovo.com
+  - wudc.lenovo.com
+  - xudc.lenovo.com
+  - zudc.lenovo.com
+  # Motorola / Lenovo OEM Telemetry, Activation & Cloud Services
+  - ldc-open.lenovo.com
+  - ldc-open.lenovo.com.cn
+  - cdnmyui.lenovomm.cn
+  - uki.lenovomm.com
+  - uss-us.lenovomm.com
+  - one.lenovo.com
+  - fossa.mot.com
+  - fossa-mbg.mot.com
+  - idart.mot.com
+  - motpaks.com
+  - mmactivation.appspot.com
+  - mmactivation-staging.appspot.com
+  - store-ota.svcmot.com
+  - app.helloyoumotorola.com.br
+  - cloud.motorola-mail.com
+  - ec2-54-222-225-171.cn-north-1.compute.amazonaws.com.cn
+  # Qualcomm Connected Cloud (com.qti.qcc)
+  - qcc.qualcomm.com
+
+android_glance_inmobi_adware:
+  # InMobi Installer & Swish / Pinsight (com.inmobi.installer)
+  - beacons.glance.inmobi.com
+  - glance.inmobi.com
+  - api.swishapps.ai
+  - sta-fusion-files-cf.pinsightmedia.com
+  # Glance Lockscreen & Widget Adware (embedded in com.motorola.timeweatherwidget)
+  - glance.com
+  - accounts.glance.com
+  - auth.glance.com
+  - click.glance.com
+  - trends.glance.com
+  - nostra.glance.com
+  - ailooks.glance.com
+  - api.ailooks.tv.glance.com
+  - bifrost.ailooks.glance.com
+  - zapps.ailooks.glance.com
+  - m-us.spaces.glanceapis.com
+  - s-us.spaces.glanceapis.com
+  - s-us.ls.glanceai.glanceapis.com
+  - sh.tv.glanceapis.com
+  - x-in.tv.glanceapis.com
+  - airtel-gtv.ailooks.glanceapis.com
+
+android_mobile_ad_and_tracking_sdks:
+  # Google Mobile Ads, Analytics & Crashlytics
+  - app-measurement.com
+  - ad.doubleclick.net
+  - g.doubleclick.net
+  - googleads.g.doubleclick.net
+  - pubads.g.doubleclick.net
+  - static.doubleclick.net
+  - pagead2.googlesyndication.com
+  - tpc.googlesyndication.com
+  - www.googleadservices.com
+  - adservice.google.com
+  - admob-gmats.uc.r.appspot.com
+  - fundingchoicesmessages.google.com
+  - imasdk.googleapis.com
+  - www.google-analytics.com
+  - ssl.google-analytics.com
+  - www.googletagmanager.com
+  - firebase-settings.crashlytics.com
+  - crashlyticsreports-pa.googleapis.com
+  # Device Fingerprinting, Session Replay & Location Trackers
+  - api.fpjs.io
+  - ap.api.fpjs.io
+  - eu.api.fpjs.io
+  - caf.dataplane.rudderstack.com
+  - cdn.quantummetric.com
+  - ingest.quantummetric.com
+  - ingesteu.quantummetric.com
+  - api.radar.io
+  - api-verified.radar.io
+  - api.cobrowse.io
+  - api.instabug.com
+  - assets.adobedtm.com
+  # Digital Turbine, Fyber, InnerActive & Taboola (bundled in Motorola apps)
+  - digitalturbine.com
+  - recommendation-api.digitalturbine.com
+  - api.fyber.com
+  - fev.fyber.com
+  - init-mp.fyber.com
+  - mediation.fyber.com
+  - offer.fyber.com
+  - postbidopt.fyber.com
+  - service.fyber.com
+  - cdn2.inner-active.mobi
+  - api.taboola.com
+  - cdn.taboola.com
+  - popup.taboola.com
+  # Attribution, Analytics & Ad Mediation SDKs
+  - api.branch.io
+  - api2.branch.io
+  - api3-eu.branch.io
+  - cdn.branch.io
+  - api2.amplitude.com
+  - api.eu.amplitude.com
+  - eu.amplitude.com
+  - eu-central-1.amplitude.com
+  - us-west-2.amplitude.com
+  - sr-client-cfg.amplitude.com
+  - sr-client-cfg.eu.amplitude.com
+  - diagnostics.prod.us-west-2.amplitude.com
+  - diagnostics.prod.eu-central-1.amplitude.com
+  - app.appsflyer.com
+  - aps-webhandler.appsflyer.com
+  - ads.flurry.com
+  - data.flurry.com
+  - datarequest.flurry.com
+  - proton.flurry.com
+  - control.kochava.com
+  - adx.ads.vungle.com
+  - config.ads.vungle.com
+  - events.ads.vungle.com
+  - logs.ads.vungle.com
+  - ads.pubmatic.com
+  - ow.pubmatic.com
+  - owsdk.pubmatic.com
+  - api16-access-sg.pangle.io
+  - api16-access-ttp.tiktokpangle.us
+  - api16-endcard-pack-sg.pangle.io
+  - mediation-sg.pangle.io
+  - unityads.unity3d.com
+  - api.usebutton.com
+  - app.usebutton.com
+  - api.tldi.tmo.apkudo.com
+  - tldi.tmo.apkudo.com
+
+android_tiktok_bytedance_telemetry:
+  # TikTok / ByteDance Logs, Monitoring, Fingerprinting & Attribution
+  - ads.tiktok.com
+  - abtest-sg-tiktok.byteoversea.com
+  - abtest-va-tiktok.byteoversea.com
+  - abtest-va-tiktok-useast2a.byteoversea.com
+  - log.byteoversea.com
+  - log16.byteoversea.com
+  - log.tiktokv.com
+  - log-va.tiktokv.com
+  - log-boot.tiktokv.com
+  - log16-normal-alisg.tiktokv.com
+  - log16-normal-useast1a.tiktokv.com
+  - log22-normal-useast1a.tiktokv.com
+  - rtlog.byteoversea.com
+  - rtlog.tiktokv.com
+  - rtlog-va.tiktokv.com
+  - rtlog-boot.tiktokv.com
+  - rtlog16-normal-useast1a.tiktokv.com
+  - xlog.byteoversea.com
+  - xlog-va.byteoversea.com
+  - xlog.tiktokv.com
+  - xlog-va.tiktokv.com
+  - mon.byteoversea.com
+  - mon-va.byteoversea.com
+  - mon.tiktokv.com
+  - mon-va.tiktokv.com
+  - mon-sg.tiktokv.com
+  - mon-i18n.tiktokv.com
+  - mon-boot.tiktokv.com
+  - mon15-normal-useast1a.tiktokv.com
+  - mon.isnssdk.com
+  - mon.snssdk.com
+  - mssdk-sg.byteoversea.com
+  - mssdk-va.byteoversea.com
+  - mssdk-sg.tiktokv.com
+  - mssdk-va.tiktokv.com
+  - mssdk-boot.tiktokv.com
+  - mcs-sg.tiktokv.com
+  - mcs-va.tiktokv.com
+  - fp-sg.tiktokv.com
+  - fp-va.tiktokv.com
+  - fp22-normal-useast1a.tiktokv.com
+  - sdfp-sg.byteoversea.com
+  - sdfp-va.byteoversea.com
+  - sdfp-sg.tiktokv.com
+  - sdfp-va.tiktokv.com
+  - ugattribution-boot.tiktokv.com
+  - ugattribution-sg.tiktokv.com
+  - location.tiktokv.com
+  # Volcano Engine / Pangle APM (TikTok & CamScanner)
+  - apm.volccdn.com
+  - apmplus.ap-southeast-1.volces.com
+  - sf16-static.i18n-pglstatp.com
+
+android_third_party_apps_telemetry:
+  # WPS Office / Kingsoft Ads & Push
+  - abroadad.cache.wpscdn.com
+  - bannera.kingsoft-office-service.com
+  - cloudnotify.wps.cn
+  # CamScanner / IntSig Collection & Logs
+  - api-cs-collection.camscanner.com
+  - data.camscanner.com
+  - log.intsig.net
+  - bcrs1.intsig.net
+  # AliExpress / UCWeb / Alibaba AppLog
+  - applog.uc.cn
+  - applog.lc.quark.cn
+  - gjapplog.ucweb.com
+  - amdc.alibaba.com
+  - amdc.aliexpress.com
+  # Huawei HMS / HiCloud Metrics & Logs
+  - metrics-dra.dt.hicloud.com
+  - metrics1.data.hicloud.com
+  - metrics2.data.hicloud.com
+  - metrics4.data.hicloud.com
+  - metrics5.data.hicloud.com
+  - logservice1.hicloud.com
+  - logservice-dra.platform.hicloud.com
+  - logservice-dre.platform.hicloud.com
+  - logbak.hicloud.com
+  - grs.dbankcloud.com
+  - huashan-datahub-drcn.emui.dbankcloud.com
+  # Baidu Location/Maps Telemetry (embedded in Motorola Weather Widget)
+  - blg.map.baidu.com
+  - daup.map.baidu.com
+  - aispace.baidu.com
+  - itsdata.map.baidu.com
+  - loc.map.baidu.com
+  - ofloc.map.baidu.com
+  # Quetta Browser Telemetry
+  - bcp.quetta.net
+  - cr.quetta.net
+  - qt.quetta.net
+  - f.quetta.net
+  # Maxthon Browser Telemetry
+  - crash-report.maxthon.com
+  - dcs.maxthon.com
+  - g.dcs.maxthon.com
+  - record.maxthon.cn
+  - mole.maxthon.com
+  - mole.maxthon.cn
+  # Carrier & Legacy Yahoo Aviate Telemetry
+  - app.analytics.t-mobile.com
+  - adn.t-mobile.com
+  - appversys.verizon.com
+  - crashes.mobile.yahoo.com
+  - exceptions.mobile.yahoo.com
+  - config.mobile.yahoo.com
+  - aviate-yql.media.yahoo.com
+
+# ═══════════════════════════════════════════════════════════════════════════
+# BRAVE BROWSER — extracted from Brave 159.1.101.67 (chrome.dll, chrome_elf.dll, VPN)
+# ═══════════════════════════════════════════════════════════════════════════
+
+brave_telemetry_and_p3a:
+  # Usage ping, P3A, STAR randomness & Web Discovery Project (WDP)
+  - usage-ping.brave.com
+  - collector.bsg.brave.com
+  - star-randsrv.bsg.brave.com
+  - collector.wdp.brave.com
+  - patterns.wdp.brave.com
+  - quorum.wdp.brave.com
+  - star.wdp.brave.com
+  # Crash reporting, Griffin/Variations experiments & feedback
+  - cr.brave.com
+  - variations.brave.com
+  - griffin.brave.com
+  - webcompat.brave.com
+  - feedback.brave.com
+  # Connectivity probe, geolocation & Private CDN
+  - detectportal.brave-http-only.com
+  - location.brave.com
+  - pcdn.brave.com
+  - pcdn.bravesoftware.com
+  - pcdn.brave.software
+
+brave_ads_and_rewards:
+  # Brave Ads delivery, OHTTP & anonymous ad beacons
+  - anonymous.ads.brave.com
+  - anonymous.ads.bravesoftware.com
+  - geo.ads.brave.com
+  - geo.ads.bravesoftware.com
+  - mywallet.ads.brave.com
+  - mywallet.ads.bravesoftware.com
+  - ohttp.ads.brave.com
+  - ohttp.ads.bravesoftware.com
+  - search.anonymous.ads.brave.com
+  - search.anonymous.ads.bravesoftware.com
+  - static.ads.brave.com
+  - static.ads.bravesoftware.com
+  # Brave Rewards, Grants, Publishers & Custodial Partners
+  - rewards.brave.com
+  - api.rewards.brave.com
+  - api.rewards.bravesoftware.com
+  - api.rewards.brave.software
+  - grant.rewards.brave.com
+  - grant.rewards.bravesoftware.com
+  - grant.rewards.brave.software
+  - payment.rewards.brave.com
+  - payment.rewards.bravesoftware.com
+  - payment.rewards.brave.software
+  - rewards-dev.brave.software
+  - rewards-stg.bravesoftware.com
+  - publishers.brave.com
+  - creators.brave.com
+  - brave.zebpay.com
+  - braveconnect.zebpay.co
+  - rewards.zebpay.co
+  - wallet.uphold.com
+  - wallet-sandbox.uphold.com
+
+brave_leo_ai_and_bloat:
+  # Brave Leo AI
+  - ai-chat.bsg.brave.com
+  - leo-ai.brave.app
+  - prod.browser-ai-includes.s.brave.app
+  # Brave News / Today, Talk & Promotional Onboarding
+  - brave-today-cdn.brave.com
+  - browser-education.brave.com
+  - talk.brave.com
+  - talk.braether.brave.com
+  # Brave Crypto Wallet & RPC/Swap Proxies
+  - wallet.brave.com
+  - wallet.brave.software
+  - s.wallet.brave.com
+  - api.0x.wallet.brave.com
+  - api-meld.wallet.brave.com
+  - blowfish.wallet.brave.com
+  - jupiter-lite.wallet.brave.com
+  - multichain.ankr.wallet.brave.com
+  - ratios.wallet.brave.com
+  - simplehash.wallet-cdn.brave.com
+  - zcash.wallet.brave.com
+  - assets.cgproxy.brave.com
+  - api.gate3.brave.com
+  - mainnet-infura.brave.com
+  - mainnet-polygon.brave.com
+  - mainnet-beta-solana.brave.com
+  - goerli-infura.brave.com
+  - sepolia-infura.brave.com
+
+# ═══════════════════════════════════════════════════════════════════════════
+# WINDOWS 11 OS TELEMETRY — extracted from Windows 11 Build 26100 LTSC
+# (diagtrack.dll, cdp.dll, Windows.ApplicationModel.Store.dll & DNS cache)
+# ═══════════════════════════════════════════════════════════════════════════
+
+windows_os_telemetry:
+  # DiagTrack / OneCollector / Vortex / Settings Telemetry
+  - vortex.data.microsoft.com
+  - vortex-win.data.microsoft.com
+  - telemetry.microsoft.com
+  - telecommand.telemetry.microsoft.com
+  - telecommand.telemetry.microsoft.com.nsatc.net
+  - oca.telemetry.microsoft.com
+  - oca.telemetry.microsoft.com.nsatc.net
+  - sqm.telemetry.microsoft.com
+  - sqm.telemetry.microsoft.com.nsatc.net
+  - watson.telemetry.microsoft.com.nsatc.net
+  - df.telemetry.microsoft.com
+  - reports.wes.df.telemetry.microsoft.com
+  - wes.df.telemetry.microsoft.com
+  - services.wes.df.telemetry.microsoft.com
+  - sqm.df.telemetry.microsoft.com
+  - settings-win.data.microsoft.com
+  - settings-sandbox.data.microsoft.com
+  - v10.events.data.microsoft.com
+  - eu-v10.events.data.microsoft.com
+  - us-v10.events.data.microsoft.com
+  - v20.events.data.microsoft.com
+  - au-v20.events.data.microsoft.com
+  - eu-v20.events.data.microsoft.com
+  - uk-v20.events.data.microsoft.com
+  - us-v20.events.data.microsoft.com
+  - events-sandbox.data.microsoft.com
+  - browser.events.data.microsoft.com
+  - pipe.aria.microsoft.com
+  - telemetry.urs.microsoft.com
+  - survey.watson.microsoft.com
+  - watson.live.com
+  - watson.microsoft.com
+  - statsfe2.ws.microsoft.com
+  - compatexchange.cloudapp.net
+  - diagnostics.support.microsoft.com
+  - corporate.stats.microsoft.com
+  # Connected Devices Platform (CDP) Activity Feed, DDS & Store Ads
+  - activity.windows.com
+  - activity.microsoft.com
+  - assets.activity.windows.com
+  - assets.activity.microsoft.com
+  - ppe.assets.activity.windows.com
+  - enterprise.activity.windows.com
+  - adbroker.mp.dse.microsoft.com
+  - sfdataservice.microsoft.com
+  - continuum.dds.microsoft.com
+  - cs.dds.microsoft.com
+  - fd.dds.microsoft.com
+  - aad.cs.dds.microsoft.com
+  - cdpcs.access.microsoft.com
+  - discovery.roaming.windows.cloud.microsoft
+  - bn2-df.notify.windows.com
+  - global.notify.windows.com
+  - pipe.dev.trafficmanager.net
+  # Extended Windows 10/11 OneCollector, Settings, Watson/WER, Feedback, Spotlight/Iris & SpyNet
+  - settings.data.microsoft.com
+  - geo.settings.data.microsoft.com.akadns.net
+  - db5.settings.data.microsoft.com.akadns.net
+  - cy2.settings.data.microsoft.com.akadns.net
+  - asimov-win.settings.data.microsoft.com.akadns.net
+  - v10c.events.data.microsoft.com
+  - v20c.events.data.microsoft.com
+  - umwatsonc.events.data.microsoft.com
+  - kmwatsonc.events.data.microsoft.com
+  - us.vortex-win.data.microsoft.com
+  - eu.vortex-win.data.microsoft.com
+  - v10-win.vortex.data.microsoft.com.akadns.net
+  - ceuswatcab01.blob.core.windows.net
+  - ceuswatcab02.blob.core.windows.net
+  - eaus2watcab01.blob.core.windows.net
+  - eaus2watcab02.blob.core.windows.net
+  - weus2watcab01.blob.core.windows.net
+  - weus2watcab02.blob.core.windows.net
+  - co4.telecommand.telemetry.microsoft.com
+  - alpha.telemetry.microsoft.com
+  - watson.ppe.telemetry.microsoft.com
+  - modern.watson.data.microsoft.com.akadns.net
+  - oca.microsoft.com
+  - feedback.windows.com
+  - feedback.microsoft-hohm.com
+  - feedback.search.microsoft.com
+  - i1.services.social.microsoft.com
+  - spynet2.microsoft.com
+  - spynetalt.microsoft.com
+  - wdcp.microsoft.com
+  - wdcpalt.microsoft.com
+  - statsfe1.ws.microsoft.com
+  - statsfe2.update.microsoft.com.akadns.net
+  - arc.msn.com
+  - ris.api.iris.microsoft.com
+  - api.iris.microsoft.com
+  - oneclient.sfx.ms
+  - mobile.pipe.aria.microsoft.com
+  - dc.services.visualstudio.com
+  - dc.applicationinsights.azure.com
+  - in.appcenter.ms
+  - nexus.officeapps.live.com
+  - nexusrules.officeapps.live.com
+  - roaming.officeapps.live.com
+  - telemetry.appex.bing.net
+  - telemetry.remoteapp.windowsazure.com
+  - diagnostics.microsoft.com
+  - data.microsoft.com
+  - tsfe.trafficshaping.dsp.mp.microsoft.com
+  - checkappexec.microsoft.com
+  - c.urs.microsoft.com
+  - urs.microsoft.com
+  - redir.metaservices.microsoft.com
+
+# ═══════════════════════════════════════════════════════════════════════════
+# MERCURY / FIREFOX / GECKO FORKS TELEMETRY
+# (Firefox, Dev, Nightly, Mercury, Waterfox, Floorp, Zen, LibreWolf, Pale Moon, SeaMonkey)
+# ═══════════════════════════════════════════════════════════════════════════
+
+firefox_mercury_telemetry:
+  # Mozilla Telemetry, Glean, OHTTP & Crash Reports
+  - incoming.telemetry.mozilla.org
+  - telemetry.mozilla.org
+  - telemetry-incoming.r53-2.services.mozilla.com
+  - probes.telemetry.mozilla.org
+  - probeinfo.telemetry.mozilla.org
+  - data.mozilla.com
+  - glean.mozilla.org
+  - qsurvey.mozilla.com
+  - crash-reports.mozilla.com
+  - crash-reports-xpsp2.mozilla.com
+  - crash-stats.mozilla.org
+  # Normandy / Nimbus Experiments, Sponsored Tiles, Suggest, Ads & DAP Attribution
+  - normandy.cdn.mozilla.net
+  - classify-client.services.mozilla.com
+  - experiment.services.mozilla.com
+  - nimbus.services.mozilla.com
+  - contile.services.mozilla.com
+  - topsites.mozilla.com
+  - topsites.services.mozilla.com
+  - tiles.services.mozilla.com
+  - merino.services.mozilla.com
+  - dap.services.mozilla.com
+  - ads.mozilla.org
+  - ads.mozilla.com
+  - ads-img.mozilla.org
+  - snippets.cdn.mozilla.net
+  - activity-stream-icons.services.mozilla.com
+  - ohttp.services.mozilla.com
+  - mozilla-ohttp.fastly-edge.com
+  - prod.ohttp-gateway.prod.webservices.mozgcp.net
+  # Pocket, Fakespot & Affiliate / Attribution Trackers
+  - getpocket.com
+  - spocs.getpocket.com
+  - getpocket.cdn.mozilla.net
+  - img-getpocket.cdn.mozilla.net
+  - pe.fakespot.com
+  - staging-partner-ads.fakespot.io
+  - mozilla-ohttp-fakespot.fastly-edge.com
+  - trustwerty.com
+  - staging.trustwerty.com
+  - app.adjust.com
+  - firefoxsearchwith.ampxdirect.com
+  # Updates, Push, Location, Speech, MITM & Captive Portal Probes
+  - aus5.mozilla.org
+  - balrog-aus5.r53-2.services.mozilla.com
+  - push.services.mozilla.com
+  - shavar.services.mozilla.com
+  - speaktome-2.services.mozilla.com
+  - mitmdetection.services.mozilla.com
+  - location.services.mozilla.com
+  - detectportal.firefox.com
+  # Firefox Fork Telemetry (Waterfox, Zen, Floorp, Pale Moon)
+  - crash-reports.waterfox.net
+  - telemetry.waterfox.net
+  - cdn1.waterfox.net/telemetry
+  - telemetry.zen-browser.app
+  - crash.zen-browser.app
+  - telemetry.floorp.app
+  - crash.floorp.app
+  - telemetry.palemoon.org
+  - aus.palemoon.org
+
+# ═══════════════════════════════════════════════════════════════════════════
+# OPERA / OPERA GX / OPERA AIR TELEMETRY & BLOAT
+# ═══════════════════════════════════════════════════════════════════════════
+
+opera_telemetry_and_bloat:
+  # Core Telemetry, Metrics, Crash, Updates & Experiments
+  - autoupdate.geo.opera.com
+  - sitecheck2.opera.com
+  - sitecheck3.opera.com
+  - sitecheck4.opera.com
+  - net.geo.opera.com
+  - xml.opera.com
+  - redir.opera.com
+  - analytics.opera.com
+  - telemetry.opera.com
+  - stats.opera.com
+  - crash.opera.com
+  - crashreport.opera.com
+  - features.opera.com
+  - variations.opera.com
+  - experiments.opera.com
+  # Speed Dial, News, Cashback, Promos, GX Corner & Aria AI
+  - speeddials.opera.com
+  - siteprefs.opera.com
+  - weather.opera.com
+  - news.opera.com
+  - opr.news
+  - api.opr.news
+  - cashback.opera.com
+  - coupons.opera.com
+  - shopping.opera.com
+  - promos.opera.com
+  - ads.opera.com
+  - ad-delivery.net
+  - gxcorner.games
+  - api.gx.me
+  - aria.opera.com
+  - ai.opera.com
+  - composer2.opera.com
+  - pinboards.opera.com
+  - api.operacdn.com
+
+# ═══════════════════════════════════════════════════════════════════════════
+# MAXTHON BROWSER (MX5 / MX6 / MX7 DESKTOP) TELEMETRY & BLOAT
+# (Mobile Maxthon endpoints also in android_third_party_apps_telemetry)
+# ═══════════════════════════════════════════════════════════════════════════
+
+maxthon_telemetry_and_bloat:
+  - stat.maxthon.com
+  - stat.maxthon.cn
+  - stats.maxthon.com
+  - analytics.maxthon.com
+  - telemetry.maxthon.com
+  - report.maxthon.com
+  - log.maxthon.com
+  - log.maxthon.cn
+  - push.maxthon.com
+  - push.maxthon.cn
+  - ad.maxthon.com
+  - ads.maxthon.com
+  - promo.maxthon.com
+  - news.maxthon.com
+  - feed.maxthon.com
+  - i.maxthon.com
+  - pc-newtab.maxthon.com
+  - newtab.maxthon.com
+  - api-newtab.maxthon.com
+  - update.maxthon.com
+  - dl.maxthon.com
+  - mx5-update.maxthon.com
+  - mx6-update.maxthon.com
+
+# ═══════════════════════════════════════════════════════════════════════════
+# CHROMIUM FORKS TELEMETRY
+# (Vivaldi, Yandex, Arc, Avast/AVG Secure Browser, CocCoc, Naver Whale,
+#  Comodo Dragon, Slimjet, 360 Browser, Wavebox, Sidekick, Comet, Dia)
+# ═══════════════════════════════════════════════════════════════════════════
+
+vivaldi_telemetry:
+  - update.vivaldi.com
+  - vivaldi.com/update
+  - metrics.vivaldi.com
+  - telemetry.vivaldi.com
+  - crash.vivaldi.com
+  - crashreports.vivaldi.com
+  - stats.vivaldi.com
+  - speeddial.vivaldi.com
+  - partners.vivaldi.com
+
+yandex_browser_telemetry:
+  - browser.yandex.com/api/telemetry
+  - browser.yandex.ru/api/telemetry
+  - mc.yandex.ru
+  - mc.yandex.com
+  - an.yandex.ru
+  - bs.yandex.ru
+  - clck.yandex.ru
+  - clck.yandex.com
+  - log.strm.yandex.ru
+  - metrica.yandex.com
+  - metrica.yandex.ru
+  - appmetrica.yandex.com
+  - report.appmetrica.yandex.net
+  - startup.mobile.yandex.net
+  - crash.browser.yandex.net
+  - api.browser.yandex.net
+  - api.browser.yandex.ru
+  - bar-navig.yandex.ru
+  - soft.export.yandex.ru
+  - update.browser.yandex.net
+  - bro-bg-store.yandex.net
+  - ntp-api.browser.yandex.net
+
+arc_and_ai_browsers_telemetry:
+  # Arc Browser & Dia (The Browser Company)
+  - telemetry.arc.net
+  - analytics.arc.net
+  - crash.arc.net
+  - events.arc.net
+  - metrics.arc.net
+  - releases.arc.net
+  - updates.arc.net
+  - o4504731565424640.ingest.sentry.io
+  - browsercompany.sentry.io
+  - firebaselogging-pa.googleapis.com
+  - firebaseinstallations.googleapis.com
+  - telemetry.diabrowser.com
+  - analytics.diabrowser.com
+  # Perplexity Comet, Wavebox & Sidekick
+  - telemetry.perplexity.ai
+  - metrics.perplexity.ai
+  - events.perplexity.ai
+  - telemetry.wavebox.io
+  - analytics.wavebox.io
+  - telemetry.meetsidekick.com
+  - analytics.meetsidekick.com
+
+avast_avg_secure_browser_telemetry:
+  - update.avastbrowser.com
+  - stats.avastbrowser.com
+  - crash.avastbrowser.com
+  - telemetry.avastbrowser.com
+  - config.avastbrowser.com
+  - update.avgbrowser.com
+  - stats.avgbrowser.com
+  - crash.avgbrowser.com
+  - telemetry.avgbrowser.com
+  - engagement-content.avgbrowser.com
+  - analytics.ff.avast.com
+  - event-tracking.ff.avast.com
+  - ping.avast.com
+  - abtest.avast.com
+  - ipmcdn.avast.com
+  - ipm-provider.ff.avast.com
+  - v7event.stats.avast.com
+  - shepherd.ff.avg.com
+  - analytics.avg.com
+  - telemetry.avg.com
+
+other_chromium_forks_telemetry:
+  # Coc Coc Browser
+  - metrics.coccoc.com
+  - log.coccoc.com
+  - crash.coccoc.com
+  - update.coccoc.com
+  - qc.coccoc.com
+  - ads.coccoc.com
+  - newtab.coccoc.com
+  # Naver Whale Browser
+  - telemetry.whale.naver.com
+  - crash.whale.naver.com
+  - update.whale.naver.com
+  - lcs.naver.com
+  - nlog.naver.com
+  - siape.veta.naver.com
+  # Comodo Dragon & Slimjet
+  - updates.comodo.com
+  - telemetry.comodo.com
+  - analytics.comodo.com
+  - update.slimjet.com
+  - telemetry.slimjet.com
+  # 360 Extreme / Secure Browser (Qihoo)
+  - stat.360safe.com
+  - s.360.cn
+  - dd.browser.360.cn
+  - update.360safe.com
+  - p.s.360.cn
+  - crash.360.cn
+  - se.360.cn/report
+
+# ═══════════════════════════════════════════════════════════════════════════
+# ALLOWED — never block (checked first, overrides everything above)
+# ═══════════════════════════════════════════════════════════════════════════
+allowed:
+  # Brave Browser Essential Endpoints (Search, Shields, Sync, Updates, Translate)
+  - brave.com
+  - www.brave.com
+  - search.brave.com
+  - cdn.search.brave.com
+  - imgs.search.brave.com
+  - tiles.search.brave.com
+  - adblock-data.s3.brave.com
+  - brave-core-ext.s3.brave.com
+  - componentupdater.brave.com
+  - crxdownload.brave.com
+  - extensionupdater.brave.com
+  - go-updater.brave.com
+  - updates.bravesoftware.com
+  - updates-cdn.bravesoftware.com
+  - safebrowsing.brave.com
+  - safebrowsing2.brave.com
+  - sb-ssl.brave.com
+  - sync-v2.brave.com
+  - translate.brave.com
+  - translate-static.brave.com
+  - dict.brave.com
+  - support.brave.app
+  # Firefox / Mercury / Gecko Essential Endpoints
+  - addons.mozilla.org
+  - addons.cdn.mozilla.net
+  - services.addons.mozilla.org
+  - accounts.firefox.com
+  - api.accounts.firefox.com
+  - sync.services.mozilla.com
+  - token.services.mozilla.com
+  - support.mozilla.org
+  - firefox.settings.services.mozilla.com
+  - tracking-protection.cdn.mozilla.net
+  - thorium.rocks
+  # Opera, Maxthon, Vivaldi & Arc Essential Endpoints (Login, Sync, Add-ons)
+  - opera.com
+  - www.opera.com
+  - addons.opera.com
+  - auth.opera.com
+  - sync.opera.com
+  - maxthon.com
+  - www.maxthon.com
+  - passport.maxthon.com
+  - my.maxthon.com
+  - vivaldi.com
+  - www.vivaldi.com
+  - vivaldi.net
+  - login.vivaldi.net
+  - bifrost.vivaldi.com
+  - arc.net
+  # Git Hosting
+  - gitlab.com
+  # Google Antigravity & Gemini Desktop Core APIs & Auth
+  - antigravity.google
+  - businessaicode.googleapis.com
+  - cloudcode-pa.googleapis.com
+  - daily-cloudcode-pa.googleapis.com
+  - oauth2.googleapis.com
+  - gemini.google.com
+  - oauthaccountmanager.googleapis.com
+  # GitFlic Repository Hosting (Required for project remotes & development)
+  - gitflic.ru
+  - api.gitflic.ru
+  - registry.gitflic.ru
+  # BrowserOS Neo Essential Endpoints
+  - docs.browseros.com
+  - browseros.com
+  # AI Agents & Services (Required for core chat & completion functionality)
+  - api.openai.com
+  - chatgpt.com
+  - auth.openai.com
+  - auth0.openai.com
+  - platform.openai.com
+  - cdn.oaistatic.com
+  - files.oaiusercontent.com
+  - api.deepai.org
+  - deepai.org
+  - opencode.ai
+  - api.opencode.ai
+  - api.z.ai
+  - chat.z.ai
+  - qwenlm.ai
+  - identity.neobrowser.ai
+  - assets.neobrowser.ai
+  - sync.neobrowser.ai
+  - help.neobrowser.ai
+  - accounts.google.com
+  - chromewebstore.google.com
+  - chromewebstore.googleapis.com
+  - clients2.googleusercontent.com/crx
+  - chrome.google.com/webstore
+  - support.google.com
+  - developer.chrome.com
+  - translate.googleapis.com
+  - safebrowsing.googleapis.com
+  - fonts.googleapis.com
+  - fonts.gstatic.com
+  - passwords.google.com
+  - passwordsleakcheck-pa.googleapis.com
+  - lens.google.com
+  - content-autofill.googleapis.com
+  - people.googleapis.com
+  - tasks.googleapis.com
+  - classroom.googleapis.com
+  - clients4.google.com/chrome-sync
+  - securitydomain-pa.googleapis.com
+  - onetimetoken.pa.googleapis.com
+  - passbox-pa.googleapis.com
